@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="7" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-14T12:43:18 IST" name="Default suite" finished-at="2026-03-14T12:43:39 IST" duration-ms="20480">
+    <groups>
+    </groups>
+    <test started-at="2026-03-14T12:43:18 IST" name="Default test" finished-at="2026-03-14T12:43:39 IST" duration-ms="20480">
+      <class name="test.Testhouseofem5">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:18 IST" name="setup" finished-at="2026-03-14T12:43:27 IST" duration-ms="8540" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:27 IST" name="objectcreation" finished-at="2026-03-14T12:43:27 IST" duration-ms="120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="titleverification()[pri:1, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:27 IST" name="titleverification" finished-at="2026-03-14T12:43:27 IST" duration-ms="36" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleverification -->
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:27 IST" name="objectcreation" finished-at="2026-03-14T12:43:27 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="loginverification()[pri:2, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:27 IST" name="loginverification" finished-at="2026-03-14T12:43:30 IST" duration-ms="2858" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginverification -->
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:30 IST" name="objectcreation" finished-at="2026-03-14T12:43:30 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="loginprocess()[pri:3, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:30 IST" name="loginprocess" finished-at="2026-03-14T12:43:30 IST" duration-ms="455" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginprocess -->
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:30 IST" name="objectcreation" finished-at="2026-03-14T12:43:30 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="signin()[pri:4, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:30 IST" name="signin" finished-at="2026-03-14T12:43:34 IST" duration-ms="3809" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signin -->
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:34 IST" name="objectcreation" finished-at="2026-03-14T12:43:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="urlverification()[pri:5, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:34 IST" name="urlverification" finished-at="2026-03-14T12:43:34 IST" duration-ms="17" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [https://www.houseofem5.com/account] but found [https://www.houseofem5.com/account?analytics_trace_id=88924c3d-155c-4b1f-9b45-3720dceb21d8]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [https://www.houseofem5.com/account] but found [https://www.houseofem5.com/account?analytics_trace_id=88924c3d-155c-4b1f-9b45-3720dceb21d8]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at test.Testhouseofem5.urlverification(Testhouseofem5.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- urlverification -->
+        <test-method signature="collections()[pri:6, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:34 IST" name="collections" finished-at="2026-03-14T12:43:34 IST" duration-ms="199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- collections -->
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:34 IST" name="objectcreation" finished-at="2026-03-14T12:43:34 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:34 IST" name="objectcreation" finished-at="2026-03-14T12:43:34 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="collectionsitem()[pri:7, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:34 IST" name="collectionsitem" finished-at="2026-03-14T12:43:37 IST" duration-ms="2974" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- collectionsitem -->
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:37 IST" name="objectcreation" finished-at="2026-03-14T12:43:37 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="sortby()[pri:8, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:37 IST" name="sortby" finished-at="2026-03-14T12:43:38 IST" duration-ms="472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sortby -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Testhouseofem5@24313fcc]" started-at="2026-03-14T12:43:38 IST" name="teardown" finished-at="2026-03-14T12:43:39 IST" duration-ms="778" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.Testhouseofem5 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
